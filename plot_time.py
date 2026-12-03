@@ -269,7 +269,7 @@ _, hist_gs = gauss_southwell_BCGD(A_train,
 plt.figure()
 plt.plot(hist_gd["time"], hist_gd["acc"], label="GD", color="blue")
 plt.plot(hist_rand["time"], hist_rand["acc"], label="Randomized BCGD", color="red")
-plt.plot(hist_gs["time"], hist_gs["acc"], label="Gauss-Southwll BCGD", color="green")
+plt.plot(hist_gs["time"], hist_gs["acc"], label="Gauss-Southwell BCGD", color="green")
 
 plt.xlabel("CPU Time (s)")
 plt.ylabel("Test Accuracy (%)")
