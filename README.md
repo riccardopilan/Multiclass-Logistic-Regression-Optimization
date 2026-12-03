@@ -12,7 +12,7 @@
 
 This project implements and compares three first-order optimization algorithms for multiclass logistic regression: **Gradient Descent (GD)**, **Randomized Block Coordinate Gradient Descent (Randomized BCGD)**, and **Gauss-Southwell Block Coordinate Gradient Descent (Gauss-Southwell BCGD)**.
 
-The algorithms are written from scratch in Python using vectorized NumPy operations and SciPy's `logsumexp` for numerical stability. We first verify correctness on a synthetic 1000×1000 dataset (50 classes), then evaluate all methods on the **Human Activity Recognition (HAR) Using Smartphones** dataset ($m = 10{,}299$ instances, $d = 561$ features, $k = 6$ classes) in terms of iterations, CPU time, and test accuracy.
+The algorithms are written from scratch in Python using vectorized NumPy operations and SciPy's `logsumexp` for numerical stability. We first verify correctness on a synthetic 1000×1000 dataset (50 classes), then evaluate all methods on the **Human Activity Recognition (HAR) With Smartphones** dataset ($m = 10{,}299$ instances, $d = 561$ features, $k = 6$ classes) in terms of iterations, CPU time, and test accuracy.
 
 ---
 
