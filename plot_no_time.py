@@ -14,8 +14,8 @@ from sklearn.decomposition import PCA
 np.random.seed(42)
 
 # Smartphone data 
-data_train = pd.read_csv("/Users/federicorusso/Desktop/Data Science/Optimization/Homework/Smartphone Data/train.csv")
-data_test = pd.read_csv("/Users/federicorusso/Desktop/Data Science/Optimization/Homework/Smartphone Data/test.csv")
+data_train = pd.read_csv("train.csv")
+data_test = pd.read_csv("test.csv")
 
 A_train_1 = data_train.drop(columns=["subject", "Activity"]).values
 A_test_1 = data_test.drop(columns=["subject", "Activity"]).values
